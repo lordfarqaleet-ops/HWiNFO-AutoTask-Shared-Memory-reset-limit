@@ -1,0 +1,1 @@
+# HWiNFO-AutoTask-Shared-Memory-reset-limit
